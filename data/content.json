@@ -1,0 +1,178 @@
+{
+  "site": {
+    "name": "Soméra",
+    "logo": "",
+    "title": "Soméra — Massage & Bien-être",
+    "tagline": "L'art du soin, le rituel du calme.",
+    "planityUrl": "https://www.planity.com/somera-maison-bien-etre-alsace-67000-strasbourg",
+    "copyright": "© 2026 Soméra. Tous droits réservés."
+  },
+  "nav": {
+    "home": "Accueil",
+    "services": "Soins",
+    "about": "L'Institut",
+    "contact": "Contact",
+    "book": "Réserver",
+    "bookMobile": "Réserver en ligne"
+  },
+  "hero": {
+    "eyebrow": "Institut de Bien-être",
+    "titleLine1": "L'art du soin,",
+    "titleEm": "le rituel du calme",
+    "subtitle": "Massages thérapeutiques & rituels de détente dans un espace pensé pour votre sérénité.",
+    "btnBook": "Prendre rendez-vous",
+    "btnServices": "Découvrir les soins",
+    "scrollHint": "Défiler",
+    "backgroundImage": "https://images.unsplash.com/photo-1600334129128-685c5582fd35?w=1800&auto=format&fit=crop&q=80"
+  },
+  "services": {
+    "eyebrow": "Nos Soins",
+    "titleLine1": "Une sélection de rituels",
+    "titleEm": "pensés pour vous",
+    "ctaText": "Vous hésitez entre plusieurs soins ?",
+    "ctaButton": "Consulter tous nos soins & disponibilités",
+    "bookButton": "Réserver ce soin",
+    "items": [
+      {
+        "id": "neck",
+        "image": "https://res.cloudinary.com/planity/image/upload/t_d_main,f_auto/tfgu5lbrczagmln9zsn9",
+        "tag": "Massage & bien-être",
+        "title": "Massage épaules & nuque",
+        "description": "Massage épaules & nuque – 45 minutes Un massage ciblé pour relâcher les tensions accumulées dans le haut du corps. Idéal pour les personnes stressées ou travaillant en position assise. • Zone dos, épaules, nuque • Pression adaptée • Détente rapide Un soulagement immédiat dans une atmosphère apaisante.",
+        "duration": "45 min",
+        "price": "65 €"
+      },
+      {
+        "id": "legs",
+        "image": "https://res.cloudinary.com/planity/image/upload/t_d_main,f_auto/ow6rcczr7smwqxqfqany",
+        "tag": "Massage & bien-être",
+        "title": "Massage jambes légères 45min",
+        "description": "Massage jambes légères – 45 minutes Un soin dédié à la détente et à la sensation de légèreté des jambes. Parfait après une journée active ou en cas de fatigue. • Travail ciblé sur les jambes • Gestes fluides et enveloppants • Sensation de légèreté Un moment de confort et de relaxation.",
+        "duration": "45 min",
+        "price": "75 €"
+      },
+      {
+        "id": "scalp-soft",
+        "image": "https://res.cloudinary.com/planity/image/upload/c_crop,w_1536,h_914,x_0,y_55/t_d_main,f_auto/vqvfaiwxob77bq70t26f",
+        "tag": "Massage & bien-être",
+        "title": "Massage crânien relaxant 30min",
+        "description": "Massage crânien – 30 minutes Un massage relaxant du cuir chevelu, idéal pour apaiser l'esprit et relâcher les tensions. • Gestes doux et enveloppants • Relaxation mentale • Détente rapide Un moment de calme profond.",
+        "duration": "30 min",
+        "price": "55 €"
+      },
+      {
+        "id": "scalp-deep",
+        "image": "https://res.cloudinary.com/planity/image/upload/c_crop,w_1536,h_914,x_0,y_55/t_d_main,f_auto/eosufsmagt6u3zsen8vn",
+        "tag": "Massage & bien-être",
+        "title": "Massage crânien relaxant 45min",
+        "description": "Massage crânien – 45 minutes Une version approfondie du massage crânien pour une relaxation encore plus intense. • Travail prolongé • Détente mentale profonde • Sensation de lâcher-prise Une pause apaisante et régénérante.",
+        "duration": "45 min",
+        "price": "75 €"
+      },
+      {
+        "id": "duo",
+        "image": "https://res.cloudinary.com/planity/image/upload/t_d_main,f_auto/ypj9vjnj8wgbxb6ubrvq",
+        "tag": "Massage & bien-être",
+        "title": "Massage Duo 1h",
+        "description": "Massage duo – 60 minutes Un moment de détente à partager à deux dans une ambiance calme et harmonieuse. • Deux personnes en simultané • Expérience relaxante • Cadre élégant et discret Idéal pour un moment de bien-être partagé.",
+        "duration": "1h",
+        "price": "200 €"
+      },
+      {
+        "id": "full-body",
+        "image": "https://res.cloudinary.com/planity/image/upload/t_d_main,f_auto/ap2wo0yvkv2ab4k1yb7j",
+        "tag": "Massage & bien-être",
+        "title": "Massage corps complet – 30 minutes",
+        "description": "Un moment de détente ciblé, idéal pour relâcher rapidement les tensions du quotidien. • Pression adaptée • Travail global ou zones prioritaires • Ambiance calme et apaisante Une pause bien-être efficace dans un cadre élégant.",
+        "duration": "30 min",
+        "price": "55 €"
+      },
+      {
+        "id": "asian-quick",
+        "image": "https://res.cloudinary.com/planity/image/upload/t_d_main,f_auto/tfgu5lbrczagmln9zsn9",
+        "tag": "Massage & bien-être",
+        "title": "Techniques asiatiques 30min (sans huile)",
+        "description": "Massage traditionnel – 30 minutes (sans huile) Un massage tonique inspiré des techniques traditionnelles, réalisé sans huile, idéal pour relâcher rapidement les tensions musculaires. • Pression plus ferme • Travail ciblé et efficace • Sensation de légèreté immédiate Parfait pour une détente rapide et dynamique.",
+        "duration": "30 min",
+        "price": "55 €"
+      },
+      {
+        "id": "asian-deep",
+        "image": "https://res.cloudinary.com/planity/image/upload/t_d_main,f_auto/ow6rcczr7smwqxqfqany",
+        "tag": "Massage & bien-être",
+        "title": "Techniques asiatiques 1h (sans huile)",
+        "description": "Massage traditionnel – 60 minutes (sans huile) Un massage profond et dynamique, inspiré des techniques asiatiques traditionnelles, permettant de relâcher les tensions et de revitaliser le corps. Réalisé sans huile, ce massage privilégie des pressions ciblées et des étirements. • Pression ferme et précise • Travail musculaire en profondeur • Sensation d'énergie et de légèreté Une approche plus tonique du bien-être.",
+        "duration": "1h",
+        "price": "100 €"
+      },
+      {
+        "id": "wellness-offer",
+        "image": "https://res.cloudinary.com/planity/image/upload/c_crop,w_1536,h_914,x_0,y_55/t_d_main,f_auto/vqvfaiwxob77bq70t26f",
+        "tag": "Massage & bien-être",
+        "title": "Offre ouverture – Massage 1h",
+        "description": "Offre d'ouverture exclusive Massage 1h au choix : • Corps complet • Massage traditionnel (sans huile) • Signature Soméra Paiement en ligne obligatoire Valable 6 mois après achat Sur rendez-vous uniquement Non remboursable Offre limitée.",
+        "duration": "1h",
+        "price": "80 €"
+      }
+    ]
+  },
+  "about": {
+    "eyebrow": "L'Institut",
+    "titleLine1": "Un espace conçu",
+    "titleEm": "pour le lâcher-prise",
+    "paragraphs": [
+      "SOMERA – Maison Bien-Être Alsace vous accueille à Strasbourg, dans un espace calme, chaleureux et professionnel, dédié exclusivement au massage bien-être.\n\nNos massages sont pensés pour offrir un moment de détente profonde, de relâchement musculaire et de sérénité, dans une ambiance soignée et apaisante.",
+      "Chaque séance est adaptée à vos besoins : fatigue, tensions, stress, jambes lourdes ou simple envie de prendre soin de vous.\nPrestations exclusivement dédiées au bien-être, sans finalité médicale ni thérapeutique."
+    ],
+    "values": [
+      "Praticiens certifiés & expérimentés",
+      "Produits 100 % naturels & biologiques",
+      "Ambiance acoustique & lumineuse maîtrisée",
+      "Confidentialité & respect total"
+    ],
+    "btnBook": "Réserver maintenant",
+    "mainImage": "https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?w=700&auto=format&fit=crop&q=80",
+    "accentImage": "https://images.unsplash.com/photo-1602192509154-0b900ee1f851?w=400&auto=format&fit=crop&q=75"
+  },
+  "testimonials": [
+    {
+      "quote": "Une heure hors du temps. Le massage suédois était parfaitement dosé, ni trop fort ni trop doux. Je recommande vivement.",
+      "author": "Sophie M."
+    },
+    {
+      "quote": "L'ambiance de l'institut est incomparable. On ressent la sérénité dès que l'on franchit la porte. Le soin aux pierres chaudes est sublime.",
+      "author": "Julien R."
+    },
+    {
+      "quote": "Je viens régulièrement pour le deep tissue. Mes douleurs chroniques ont vraiment diminué. Une adresse que je garde précieusement.",
+      "author": "Isabelle L."
+    }
+  ],
+  "contact": {
+    "eyebrow": "Nous trouver",
+    "titleLine1": "Venez nous",
+    "titleEm": "rendre visite",
+    "address": "3 Av. de la Paix, 67000 Strasbourg",
+    "phone": "+33 1 23 45 67 89",
+    "email": "bonjour@serenite-spa.fr",
+    "hours": "Lun–Sam · 9h–20h\nDim · 10h–18h",
+    "btnBook": "Réserver en ligne →",
+    "labels": {
+      "address": "Adresse",
+      "phone": "Téléphone",
+      "email": "Email",
+      "hours": "Horaires"
+    }
+  },
+  "booking": {
+    "title": "Réservation rapide",
+    "description": "Réservez votre soin directement via notre système de prise de rendez-vous en ligne. Disponibilités en temps réel, confirmation instantanée.",
+    "perks": [
+      "Disponibilités en temps réel",
+      "Confirmation par email & SMS",
+      "Annulation gratuite jusqu'à 24h",
+      "Choix du praticien"
+    ],
+    "btnText": "Ouvrir Planity"
+  }
+}

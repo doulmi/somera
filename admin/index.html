@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Administration — Sérénité</title>
+  <link rel="stylesheet" href="/admin/admin.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <div id="login-screen" class="login-screen">
+    <form id="login-form" class="login-card">
+      <h1>Administration</h1>
+      <p>Connectez-vous pour modifier le site</p>
+      <label>
+        Mot de passe
+        <input type="password" id="login-password" required autocomplete="current-password" />
+      </label>
+      <button type="submit" class="btn-primary">Connexion</button>
+      <p id="login-error" class="error-msg" hidden></p>
+    </form>
+  </div>
+
+  <div id="admin-app" class="admin-app is-hidden">
+    <header class="admin-header">
+      <div>
+        <h1>Administration du site</h1>
+        <a href="/" target="_blank" class="preview-link">Voir le site →</a>
+      </div>
+      <div class="header-actions">
+        <span id="save-status" class="save-status"></span>
+        <button type="button" id="btn-save" class="btn-primary">Enregistrer</button>
+        <button type="button" id="btn-logout" class="btn-ghost">Déconnexion</button>
+      </div>
+    </header>
+
+    <nav class="admin-tabs">
+      <button type="button" class="tab active" data-tab="brand">Logo &amp; Nom</button>
+      <button type="button" class="tab" data-tab="texts">Textes</button>
+      <button type="button" class="tab" data-tab="services">Services</button>
+      <button type="button" class="tab" data-tab="contact">Nous trouver</button>
+    </nav>
+
+    <main class="admin-main">
+
+      <!-- Logo & Nom -->
+      <section id="panel-brand" class="panel active">
+        <h2>Logo &amp; Nom</h2>
+        <div class="form-grid">
+          <label>Nom du site<input type="text" data-path="site.name" /></label>
+          <label>Titre de la page (onglet)<input type="text" data-path="site.title" /></label>
+          <label>Slogan (footer)<input type="text" data-path="site.tagline" /></label>
+          <label>Copyright<input type="text" data-path="site.copyright" /></label>
+          <label class="full">URL Planity<input type="url" data-path="site.planityUrl" /></label>
+        </div>
+        <div class="logo-upload">
+          <h3>Logo</h3>
+          <p class="hint">Laissez vide pour afficher le nom en texte. Formats : JPG, PNG, WebP, SVG (max 2 Mo).</p>
+          <div class="logo-preview-wrap">
+            <img id="logo-preview" alt="Aperçu logo" hidden />
+            <span id="logo-placeholder" class="logo-placeholder">Aucun logo</span>
+          </div>
+          <input type="file" id="logo-file" accept="image/*" />
+          <button type="button" id="btn-upload-logo" class="btn-secondary">Téléverser le logo</button>
+          <button type="button" id="btn-remove-logo" class="btn-ghost">Supprimer le logo</button>
+        </div>
+      </section>
+
+      <!-- Textes -->
+      <section id="panel-texts" class="panel">
+        <h2>Navigation</h2>
+        <div class="form-grid">
+          <label>Accueil<input type="text" data-path="nav.home" /></label>
+          <label>Soins<input type="text" data-path="nav.services" /></label>
+          <label>L'Institut<input type="text" data-path="nav.about" /></label>
+          <label>Contact<input type="text" data-path="nav.contact" /></label>
+          <label>Réserver<input type="text" data-path="nav.book" /></label>
+          <label>Réserver (mobile)<input type="text" data-path="nav.bookMobile" /></label>
+        </div>
+
+        <h2>Hero</h2>
+        <div class="form-grid">
+          <label>Surtitre<input type="text" data-path="hero.eyebrow" /></label>
+          <label>Titre ligne 1<input type="text" data-path="hero.titleLine1" /></label>
+          <label>Titre italique<input type="text" data-path="hero.titleEm" /></label>
+          <label class="full">Sous-titre<textarea data-path="hero.subtitle" rows="2"></textarea></label>
+          <label>Bouton RDV<input type="text" data-path="hero.btnBook" /></label>
+          <label>Bouton soins<input type="text" data-path="hero.btnServices" /></label>
+          <label>Indication scroll<input type="text" data-path="hero.scrollHint" /></label>
+          <label class="full">Image de fond (URL)<input type="url" data-path="hero.backgroundImage" /></label>
+        </div>
+
+        <h2>Section Soins (en-tête)</h2>
+        <div class="form-grid">
+          <label>Surtitre<input type="text" data-path="services.eyebrow" /></label>
+          <label>Titre ligne 1<input type="text" data-path="services.titleLine1" /></label>
+          <label>Titre italique<input type="text" data-path="services.titleEm" /></label>
+          <label>Texte CTA<input type="text" data-path="services.ctaText" /></label>
+          <label>Bouton CTA<input type="text" data-path="services.ctaButton" /></label>
+          <label>Bouton réserver (cartes)<input type="text" data-path="services.bookButton" /></label>
+        </div>
+
+        <h2>L'Institut</h2>
+        <div class="form-grid">
+          <label>Surtitre<input type="text" data-path="about.eyebrow" /></label>
+          <label>Titre ligne 1<input type="text" data-path="about.titleLine1" /></label>
+          <label>Titre italique<input type="text" data-path="about.titleEm" /></label>
+          <label class="full">Paragraphe 1<textarea data-path="about.paragraphs.0" rows="3"></textarea></label>
+          <label class="full">Paragraphe 2<textarea data-path="about.paragraphs.1" rows="3"></textarea></label>
+          <label>Valeur 1<input type="text" data-path="about.values.0" /></label>
+          <label>Valeur 2<input type="text" data-path="about.values.1" /></label>
+          <label>Valeur 3<input type="text" data-path="about.values.2" /></label>
+          <label>Valeur 4<input type="text" data-path="about.values.3" /></label>
+          <label>Bouton<input type="text" data-path="about.btnBook" /></label>
+          <label class="full">Image principale (URL)<input type="url" data-path="about.mainImage" /></label>
+          <label class="full">Image accent (URL)<input type="url" data-path="about.accentImage" /></label>
+        </div>
+
+        <h2>Témoignages</h2>
+        <div id="testimonials-editor"></div>
+
+        <h2>Réservation rapide</h2>
+        <div class="form-grid">
+          <label>Titre<input type="text" data-path="booking.title" /></label>
+          <label>Bouton<input type="text" data-path="booking.btnText" /></label>
+          <label class="full">Description<textarea data-path="booking.description" rows="2"></textarea></label>
+          <label>Avantage 1<input type="text" data-path="booking.perks.0" /></label>
+          <label>Avantage 2<input type="text" data-path="booking.perks.1" /></label>
+          <label>Avantage 3<input type="text" data-path="booking.perks.2" /></label>
+          <label>Avantage 4<input type="text" data-path="booking.perks.3" /></label>
+        </div>
+      </section>
+
+      <!-- Services -->
+      <section id="panel-services" class="panel">
+        <div class="panel-head">
+          <h2>Services</h2>
+          <button type="button" id="btn-add-service" class="btn-secondary">+ Ajouter un service</button>
+        </div>
+        <div id="services-editor"></div>
+      </section>
+
+      <!-- Contact -->
+      <section id="panel-contact" class="panel">
+        <h2>Nous trouver</h2>
+        <div class="form-grid">
+          <label>Surtitre<input type="text" data-path="contact.eyebrow" /></label>
+          <label>Titre ligne 1<input type="text" data-path="contact.titleLine1" /></label>
+          <label>Titre italique<input type="text" data-path="contact.titleEm" /></label>
+          <label class="full">Adresse<input type="text" data-path="contact.address" /></label>
+          <label>Téléphone<input type="text" data-path="contact.phone" /></label>
+          <label>Email<input type="email" data-path="contact.email" /></label>
+          <label class="full">Horaires<textarea data-path="contact.hours" rows="2"></textarea></label>
+          <label>Bouton réserver<input type="text" data-path="contact.btnBook" /></label>
+          <label>Libellé adresse<input type="text" data-path="contact.labels.address" /></label>
+          <label>Libellé téléphone<input type="text" data-path="contact.labels.phone" /></label>
+          <label>Libellé email<input type="text" data-path="contact.labels.email" /></label>
+          <label>Libellé horaires<input type="text" data-path="contact.labels.hours" /></label>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <script src="/admin/admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,341 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --cream: #f9f5f0;
+  --warm: #f0e8dc;
+  --stone: #c8b89a;
+  --earth: #6b5744;
+  --bark: #3d2e22;
+  --ink: #1a1410;
+  --muted: #7a6e65;
+  --danger: #a04444;
+  --font: 'Jost', system-ui, sans-serif;
+}
+
+body {
+  font-family: var(--font);
+  background: var(--cream);
+  color: var(--ink);
+  line-height: 1.5;
+  min-height: 100vh;
+}
+
+.is-hidden {
+  display: none !important;
+}
+
+/* Login */
+.login-screen {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.login-card {
+  background: #fff;
+  padding: 40px;
+  width: 100%;
+  max-width: 400px;
+  border: 1px solid var(--warm);
+}
+
+.login-card h1 {
+  font-size: 1.5rem;
+  font-weight: 500;
+  margin-bottom: 8px;
+  color: var(--bark);
+}
+
+.login-card p { color: var(--muted); margin-bottom: 24px; font-size: 0.9rem; }
+
+.login-card label {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--earth);
+  margin-bottom: 20px;
+}
+
+.login-card input {
+  display: block;
+  width: 100%;
+  margin-top: 8px;
+  padding: 12px 14px;
+  border: 1px solid var(--warm);
+  font-family: inherit;
+  font-size: 1rem;
+  background: var(--cream);
+}
+
+.error-msg {
+  color: var(--danger);
+  font-size: 0.85rem;
+  margin-top: 12px;
+}
+
+/* Layout */
+.admin-app { min-height: 100vh; }
+
+.admin-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 20px 32px;
+  background: #fff;
+  border-bottom: 1px solid var(--warm);
+  flex-wrap: wrap;
+}
+
+.admin-header h1 {
+  font-size: 1.2rem;
+  font-weight: 500;
+  color: var(--bark);
+}
+
+.preview-link {
+  font-size: 0.85rem;
+  color: var(--earth);
+  text-decoration: none;
+}
+
+.preview-link:hover { text-decoration: underline; }
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.save-status {
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+.save-status.ok { color: #4a7c59; }
+.save-status.err { color: var(--danger); }
+
+/* Tabs */
+.admin-tabs {
+  display: flex;
+  gap: 0;
+  background: var(--warm);
+  padding: 0 32px;
+  overflow-x: auto;
+}
+
+.tab {
+  padding: 14px 20px;
+  border: none;
+  background: none;
+  font-family: inherit;
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+  cursor: pointer;
+  border-bottom: 2px solid transparent;
+  white-space: nowrap;
+}
+
+.tab:hover { color: var(--bark); }
+.tab.active {
+  color: var(--bark);
+  border-bottom-color: var(--earth);
+  background: var(--cream);
+}
+
+/* Main */
+.admin-main {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 32px 24px 80px;
+}
+
+.panel { display: none; }
+.panel.active { display: block; }
+
+.panel h2 {
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--bark);
+  margin: 32px 0 16px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--warm);
+}
+
+.panel h2:first-child { margin-top: 0; }
+
+.panel-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.panel-head h2 { margin: 0; border: none; padding: 0; }
+
+/* Forms */
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.form-grid .full { grid-column: 1 / -1; }
+
+label {
+  display: block;
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--earth);
+}
+
+input, textarea, select {
+  display: block;
+  width: 100%;
+  margin-top: 6px;
+  padding: 10px 12px;
+  border: 1px solid var(--warm);
+  font-family: inherit;
+  font-size: 0.92rem;
+  background: #fff;
+  color: var(--ink);
+  border-radius: 2px;
+}
+
+textarea { resize: vertical; min-height: 60px; }
+
+.hint {
+  font-size: 0.85rem;
+  color: var(--muted);
+  margin-bottom: 16px;
+}
+
+/* Logo upload */
+.logo-upload {
+  margin-top: 24px;
+  padding: 24px;
+  background: #fff;
+  border: 1px solid var(--warm);
+}
+
+.logo-upload h3 {
+  font-size: 0.9rem;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+.logo-preview-wrap {
+  width: 160px;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--cream);
+  border: 1px dashed var(--stone);
+  margin-bottom: 16px;
+  overflow: hidden;
+}
+
+.logo-preview-wrap img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.logo-placeholder {
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+#logo-file { margin-bottom: 12px; }
+
+/* Service cards in admin */
+.service-editor {
+  background: #fff;
+  border: 1px solid var(--warm);
+  padding: 20px;
+  margin-bottom: 16px;
+}
+
+.service-editor-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.service-editor-header h3 {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--bark);
+}
+
+.service-editor .form-grid { margin-top: 0; }
+
+.testimonial-editor {
+  background: #fff;
+  border: 1px solid var(--warm);
+  padding: 16px;
+  margin-bottom: 12px;
+}
+
+/* Buttons */
+.btn-primary, .btn-secondary, .btn-ghost, .btn-danger {
+  font-family: inherit;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 12px 24px;
+  border: 1.5px solid var(--earth);
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+
+.btn-primary {
+  background: var(--earth);
+  color: var(--cream);
+}
+
+.btn-primary:hover { background: var(--bark); border-color: var(--bark); }
+
+.btn-secondary {
+  background: #fff;
+  color: var(--earth);
+}
+
+.btn-secondary:hover { background: var(--warm); }
+
+.btn-ghost {
+  background: transparent;
+  color: var(--earth);
+  border-color: var(--stone);
+}
+
+.btn-ghost:hover { background: var(--warm); }
+
+.btn-danger {
+  background: transparent;
+  color: var(--danger);
+  border-color: var(--danger);
+  padding: 8px 14px;
+  font-size: 0.68rem;
+}
+
+.btn-danger:hover { background: var(--danger); color: #fff; }
+
+@media (max-width: 640px) {
+  .form-grid { grid-template-columns: 1fr; }
+  .admin-header { padding: 16px; }
+  .admin-tabs { padding: 0 16px; }
+}

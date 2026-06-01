@@ -9,6 +9,7 @@ const app = express();
 const PORT = process.env.PORT || 3000;
 const ADMIN_PASSWORD = process.env.ADMIN_PASSWORD || 'admin123';
 const UPLOADS_DIR = path.join(__dirname, 'uploads');
+const PUBLIC_DIR = path.join(__dirname, 'public');
 
 const upload = multer({
   storage: multer.memoryStorage(),
@@ -71,16 +72,12 @@ function sendAdminPage(_req, res) {
   res.sendFile(path.join(__dirname, 'admin', 'index.html'));
 }
 
-app.get('/', (_req, res) => {
-  res.sendFile(path.join(__dirname, 'index.html'));
-});
-
 app.get('/admin', sendAdminPage);
 app.get('/admin/', sendAdminPage);
 app.use('/admin', express.static(path.join(__dirname, 'admin'), { index: false }));
 
 app.use('/uploads', express.static(UPLOADS_DIR));
-app.use(express.static(__dirname));
+app.use(express.static(PUBLIC_DIR));
 
 module.exports = app;
 

@@ -5,7 +5,13 @@
 (function () {
   'use strict';
 
+  let abortController = null;
+
   function init() {
+    if (abortController) abortController.abort();
+    abortController = new AbortController();
+    const { signal } = abortController;
+
     const navbar = document.getElementById('navbar');
     if (!navbar) return;
 
@@ -17,7 +23,7 @@
         navbar.classList.remove('scrolled');
       }
     }
-    window.addEventListener('scroll', updateNavbar, { passive: true });
+    window.addEventListener('scroll', updateNavbar, { passive: true, signal });
     updateNavbar();
 
     // ── Hamburger / Mobile Menu ───────────────────
@@ -43,7 +49,7 @@
         mobileMenu.classList.remove('open');
         hamburger.classList.remove('open');
       }
-    });
+    }, { signal });
 
     // ── Smooth scroll for anchor links ───────────
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
@@ -95,7 +101,7 @@
         }
       });
     }
-    window.addEventListener('scroll', setActiveNav, { passive: true });
+    window.addEventListener('scroll', setActiveNav, { passive: true, signal });
 
     // ── Subtle parallax on hero bg ────────────────
     const heroBg = document.querySelector('.hero-bg');
@@ -105,7 +111,7 @@
         if (y < window.innerHeight) {
           heroBg.style.transform = `translateY(${y * 0.28}px)`;
         }
-      }, { passive: true });
+      }, { passive: true, signal });
     }
   }
 

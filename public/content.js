@@ -220,19 +220,36 @@
     </footer>`;
   }
 
-  async function loadContent() {
-    const res = await fetch('/api/content');
+  let contentHash = '';
+  const POLL_MS = 10000;
+
+  async function loadContent(isPoll) {
+    const res = await fetch('/api/content', { cache: 'no-store' });
     if (!res.ok) throw new Error('Impossible de charger le contenu');
     const data = await res.json();
+    const hash = JSON.stringify(data);
+    if (isPoll && hash === contentHash) return;
+    contentHash = hash;
+    const scrollY = window.scrollY;
     renderPage(data);
     window.dispatchEvent(new Event('content-ready'));
+    if (isPoll) window.scrollTo(0, scrollY);
   }
 
-  loadContent().catch(err => {
+  loadContent(false).catch(err => {
     document.body.innerHTML = `<div style="padding:2rem;font-family:sans-serif;color:#3d2e22">
       <h1>Erreur de chargement</h1>
       <p>${esc(err.message)}</p>
       <p>Lancez le serveur avec <code>npm start</code></p>
     </div>`;
+  });
+
+  setInterval(() => {
+    if (document.hidden) return;
+    loadContent(true).catch(() => {});
+  }, POLL_MS);
+
+  document.addEventListener('visibilitychange', () => {
+    if (!document.hidden) loadContent(true).catch(() => {});
   });
 })();

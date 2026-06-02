@@ -32,6 +32,7 @@ function checkAuth(req, res, next) {
 
 app.get('/api/content', async (_req, res) => {
   try {
+    res.set('Cache-Control', 'no-store, no-cache, must-revalidate');
     res.json(await readContent());
   } catch (err) {
     res.status(500).json({ error: err.message });

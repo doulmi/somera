@@ -71,7 +71,7 @@
   }
 
   async function loadContent() {
-    const res = await fetch('/api/content');
+    const res = await fetch('/api/content', { cache: 'no-store' });
     const data = await res.json().catch(() => null);
     if (!res.ok || !data) {
       throw new Error((data && data.error) || 'Impossible de charger le contenu');
